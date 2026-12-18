@@ -69,7 +69,7 @@ let bestScore = -Infinity;
 enemy.hand.forEach((cardId, index) => {
 if (!canPlayCard(game, 'enemy', index)) return;
 // Lower difficulties sometimes play a weaker, readable card instead.
-const noise = (1 - game.difficulty.aiSkill) * game.rng() * 60;
+const noise = (1 - game.difficulty.aiSkill) * game.rng() * 40;
 const score = scorePlay(game, index) - noise;
 if (score > bestScore) { bestScore = score; bestIndex = index;}
 });

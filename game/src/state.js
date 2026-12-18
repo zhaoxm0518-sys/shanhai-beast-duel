@@ -40,7 +40,7 @@ playedElements: new Set(), resonanceUsed: false,
 
 export const DIFFICULTIES = {
 easy: { key: 'easy', label: '简单 Easy', aiHealth: 26, aiSkill: 0.35},
-normal: { key: 'normal', label: '普通 Normal', aiHealth: 30, aiSkill: 0.75},
+normal: { key: 'normal', label: '普通 Normal', aiHealth: 30, aiSkill: 0.85},
 hard: { key: 'hard', label: '困难 Hard', aiHealth: 34, aiSkill: 1.0},
 };
 
